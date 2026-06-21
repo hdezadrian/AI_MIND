@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI_MIND — Incremental</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="gr">
+
+    <div class="topbar">
+      <div class="game-title">◈ AI_MIND</div>
+      <div class="topbar-counters">
+        <div class="tok-display">tokens: <span id="tc">0</span></div>
+        <div class="rp-display">research: <span id="rp">0</span></div>
+      </div>
+      <div class="save-indicator" id="save-indicator">○ autosave</div>
+    </div>
+
+    <div class="body">
+
+      <div class="col-threads" id="col-threads-wrapper">
+        <div class="sec-title" style="padding:10px 12px 8px;margin:0;border-bottom:1px solid #13151f;position:sticky;top:0;background:#0a0c12;z-index:2;">
+          <i class="ti ti-cpu"></i>processing threads
+        </div>
+        <div class="threads-click-zone" id="threads-click-zone"></div>
+        <div class="hint-line" id="threads-hint">click column to process</div>
+      </div>
+
+      <div class="vsep"></div>
+
+      <div class="col-center" id="col-center-panel">
+        <div class="section" style="flex:1.1;">
+          <div class="sec-title">
+            <i class="ti ti-building"></i>company offices
+            <span class="sec-title-rate" id="offices-rp-rate">0 RP/s</span>
+          </div>
+          <div class="offices-floor" id="offices-floor">
+            <div class="dept-block">
+              <div class="dept-block-title">Core AI &amp; Engineering</div>
+              <div class="dept-floor-grid" id="dept-floor-core-ai"></div>
+            </div>
+            <div class="dept-block">
+              <div class="dept-block-title">Product &amp; Strategy</div>
+              <div class="dept-floor-grid" id="dept-floor-product"></div>
+            </div>
+            <div class="dept-block">
+              <div class="dept-block-title">Ethics &amp; Compliance</div>
+              <div class="dept-floor-grid" id="dept-floor-ethics"></div>
+            </div>
+          </div>
+        </div>
+        <div class="hsep"></div>
+        <div class="section" style="flex:0.9;">
+          <div class="sec-title"><i class="ti ti-server"></i>data center</div>
+          <div class="dc-floor" id="dc-floor"></div>
+        </div>
+      </div>
+
+      <div class="vsep"></div>
+
+      <div class="col-right">
+        <div class="right-sections">
+
+          <div class="rsec rsec-upgrades" id="rsec-thread-upgrades">
+            <div class="rsec-title">
+              <i class="ti ti-circuit-motor"></i>thread upgrades
+            </div>
+            <div class="rsec-body" id="rsec-body-thread-upgrades">
+              </div>
+          </div>
+
+          <div class="rsec rsec-upgrades" id="rsec-departments">
+            <div class="rsec-title">
+              <i class="ti ti-building"></i>departments
+            </div>
+            <div class="rsec-body" id="rsec-body-departments">
+              </div>
+          </div>
+
+          <div class="rsec rsec-upgrades" id="rsec-data-center">
+            <div class="rsec-title">
+              <i class="ti ti-server"></i>data center
+            </div>
+            <div class="rsec-body" id="rsec-body-data-center">
+              </div>
+          </div>
+
+          <div class="rsec rsec-aitree" id="rsec-ai-tree">
+            <div class="rsec-title">
+              <i class="ti ti-atom"></i>ai tree
+            </div>
+            <div class="rsec-body">
+              <button class="open-btn-large" onclick="toggleRightPanel('ai-tree')">
+                <i class="ti ti-player-play"></i>open
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+
+    <div class="bottom-nav">
+      <button class="bnav-btn" data-tab="milestones"><i class="ti ti-flag"></i>milestones</button>
+      <button class="bnav-btn" data-tab="rebirth"><i class="ti ti-refresh"></i>rebirth</button>
+      <button class="bnav-btn" data-tab="database"><i class="ti ti-database"></i>database</button>
+      <button class="bnav-btn" data-tab="settings"><i class="ti ti-settings"></i>settings</button>
+    </div>
+
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
